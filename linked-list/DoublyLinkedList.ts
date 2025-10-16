@@ -71,6 +71,8 @@ class DoublyLinkedList<T> implements ILinkedList<T> {
                 curr.next = node;
             }
         }
+
+        console.log(`value ${val} inserted at ${position !== undefined ? `position ${position}` : 'tail'}`);
     }
 
     remove (val: T) {

@@ -6,13 +6,13 @@ import SinglyLinkedList from './SinglyLinkedList';
 const sll = new SinglyLinkedList<number>();
 sll.print(); // null
 
-sll.insert(3);
+sll.insert(3); // value 3 inserted at tail
 sll.print(); // 3 -> null
 
-sll.insert(1, 0);
+sll.insert(1, 0); // value 1 inserted at position 0
 sll.print(); // 1 -> 3 -> null
 
-sll.insert(2, 1);
+sll.insert(2, 1); // value 2 inserted at position 1
 sll.print(); // 1 -> 2 -> 3 -> null
 
 sll.search(1); // value 1 found at head of linked list
@@ -33,13 +33,13 @@ sll.remove(3); // cannot remove value 3 from an empty list
 const dll = new DoublyLinkedList<number>();
 dll.print(); // null
 
-dll.insert(3);
+dll.insert(3); // value 3 inserted at tail
 dll.print(); // 3 <-> null
 
-dll.insert(1, 0);
+dll.insert(1, 0); // value 1 inserted at position 0
 dll.print(); // 1 <-> 3 <-> null
 
-dll.insert(2, 1);
+dll.insert(2, 1); // value 2 inserted at position 1
 dll.print(); // 1 <-> 2 <-> 3 <-> null
 
 dll.search(1); // value 1 found at head of linked list

@@ -64,6 +64,8 @@ class SinglyLinkedList<T> implements ILinkedList<T> {
             node.next = curr ? curr.next : null;
             if (curr?.next) curr.next = node;
         }
+
+        console.log(`value ${val} inserted at ${position !== undefined ? `position ${position}` : 'tail'}`);
     }
 
     remove (val: T) {
