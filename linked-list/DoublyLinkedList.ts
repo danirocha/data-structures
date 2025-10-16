@@ -1,4 +1,4 @@
-import { ILinkedList, NodeOrNull } from './interfaces';
+import { ILinkedList, NodeOrNull } from '../interfaces';
 import ListNode from './ListNode';
 
 class DoublyLinkedList<T> implements ILinkedList<T> {

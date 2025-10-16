@@ -1,4 +1,4 @@
-import { ILinkedList, NodeOrNull } from './interfaces';
+import { ILinkedList, NodeOrNull } from '../interfaces';
 import ListNode from './ListNode';
 
 class SinglyLinkedList<T> implements ILinkedList<T> {
