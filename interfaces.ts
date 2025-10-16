@@ -28,4 +28,12 @@ interface IStack<T> extends IDataStructure<T> {
     peek(): T | void,
 }
 
-export { IListNode, ILinkedList, NodeOrNull, IStack };
+interface IQueue<T> extends IDataStructure<T> {
+    queue: T[],
+    size: number
+    push(val: T): void,
+    shift(): T | void,
+    peek(): T | void,
+}
+
+export { IListNode, ILinkedList, NodeOrNull, IStack, IQueue };

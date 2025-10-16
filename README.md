@@ -4,12 +4,12 @@ An exercise of implementing various data structures in TypeScript for studying p
 
 1. Linked list
 
-    1.1. as a playlist
-    
-    1.2. as a GPS step-by-step route
+    > as a songs playlist
     
 2.  Stack
     
-    2.1. as a recipe guide
-    
-    2.2. as a pile of plates
+    > as a pile of plates
+
+3. Queue
+
+    >  as a Coffee Shop customers line
