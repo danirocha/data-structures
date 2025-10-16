@@ -4,9 +4,7 @@ class Stack<T> implements IStack<T> {
     constructor(public stack: T[] = []) {}
     
     get size(): number {
-        const size = this.stack.length;
-        console.log(`stack size: ${size}`);
-        return size;
+        return this.stack.length;
     }
 
     get isEmpty(): boolean {

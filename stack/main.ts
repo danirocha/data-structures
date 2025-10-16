@@ -1,7 +1,7 @@
 import Stack from "./Stack";
 
 const s = new Stack<number>([3]);
-s.size; // stack size: 1
+console.log(`stack size: ${s.size}`); // 1
 s.push(5); // pushed value: 5
 s.pop(); // popped value: 5
 s.peek(); // top value: 3
